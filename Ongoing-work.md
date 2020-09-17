@@ -1,3 +1,12 @@
+2020/09/17:
+
+Still working on stuff related to the "roots of orders" after an update that brought some things.
+After the "interceptor return to carrier" order, and the larva order "what make the larva roam around and die off creep",
+I'm currently in the Harvest orders, but those seems to have some complexity, will take more time, possibly even enough
+to justify making an update once whatever is done is done with those.
+Note: keeping the previous entry for now, probably will delete it (and others if there are more) once I'm done with
+the "roots of orders" and there isn't a link between entries anymore.
+
 2020/08/21:
 
 I've worked on the "roots of orders" functions.The pair of functions of the corresponding hook define what an unit do depending on its **mainOrderId** and **secondaryOrderId**.  
