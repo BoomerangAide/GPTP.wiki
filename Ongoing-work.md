@@ -1,3 +1,10 @@
+2020/10/07:
+
+Version 5.930 released, with harvest orders, burrow orders, and more.    
+Will still go around the possible orders before going back to other stuff.    
+I'm a bit concerned over needing something significant to justify getting into
+version 6 and above, I'm further from that than expected.
+
 2020/09/17:
 
 Still working on stuff related to the "roots of orders" after an update that brought some things.    
