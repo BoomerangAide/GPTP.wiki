@@ -1,3 +1,30 @@
+2020/12/29:
+
+Finally done with things from the "roots of orders" with version 5.940.  
+Things that may be seen as incomplete:
+* I didn't hook `orders_LiftOff` and `orders_DroneLand` as they are code for
+the alpha/beta flying version of the Zerg Drone, and may not be compatible
+with the way things evolved later, so could malfunction/crash even if perfectly
+hooked.
+* I didn't hook `orders_WatchTarget`, seems to be an AI-related order, probably
+not meaningful.
+* I ignored the CTFCOP related orders.
+* `orders_ComputerAI` would probably be deeply flawed as many things to use it
+would require hooking more functions themselves requiring more hooks and so on,
+and the whole thing would not be test-friendly, so didn't push my luck with this one.
+* `orders_HarassMove` and `orders_AIPatrol` may be simpler to use, maybe, but still
+the issue of testing.
+* I didn't hook `orders_Neutral`, a weird function that seemed to turn the entire owner
+of the neutral unit against a single autotarget
+* I didn't hook `orders_InitPsiProvider`, **hooks\psi_field_util.cpp** provides the `addPsiField`
+function that is similar enough (just lack "return to idle" actions (that vary a bit depending
+on the code used) before returning.
+* Some hooked functions may not be fully useful due to lack of deeper hooking (I think the
+harvest functions split a lot).
+
+Now next advancements will be in 2021, not sure what hooks I will have a look at next, there's
+still plenty to do.
+
 2020/10/07:
 
 Version 5.930 released, with harvest orders, burrow orders, and more.    
