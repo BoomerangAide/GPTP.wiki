@@ -1,3 +1,13 @@
+2021/02/04:
+
+Actually, I wasn't done with the root of orders.  
+In next version, a new function will be added there, notably
+adding the handling of units within a bunker.  
+Another change will be a hack (rather than a regular hook)
+allowing to change the displayed portrait. May not be the
+cleanest or easy to use solution, but still can be useful.  
+And other things are worked on...
+
 2020/12/29:
 
 Finally done with things from the "roots of orders" with version 5.940.  
