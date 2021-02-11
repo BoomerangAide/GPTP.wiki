@@ -1,3 +1,15 @@
+2021/02/11:
+
+I decided to tackle CMDRECV_SaveGame and CMDRECV_LoadGame, very useful
+for advanced mods since the normal versions don't even work that well
+merely with "use maps settings".  
+But obviously, it will be hard, probably impossible to completely hook
+the "save" one, though the "load" one seems surprisingly shorter, so
+might be easier.  
+But even if I know I won't make a full hook, still need to study the
+whole thing to know where I can add interactions, changes, and debug
+that mess.
+
 2021/02/04:
 
 Actually, I wasn't done with the root of orders.  
