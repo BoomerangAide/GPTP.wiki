@@ -1,3 +1,9 @@
+2021/03/29:
+
+Due to other projects and health issues, I didn't give any time for GPTP
+recently. Hopefully I will find some time for it soon again.  
+Writing this may put some pressure on myself to get back in earlier.
+
 2021/02/11:
 
 I decided to tackle CMDRECV_SaveGame and CMDRECV_LoadGame, very useful
