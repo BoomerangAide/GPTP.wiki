@@ -1,3 +1,12 @@
+2021/05/18:
+
+Tried to get back in the save/load hooking, but it's depressingly confusing and
+nonsensical. Giving up again for a while now.  
+But maybe next time I will just give up on that specific stuff, and restart
+making hooks more within my reach.  
+Sorry that I can't do better than that, it's frustrating to not be able to do
+all there's to do (talking about GPTP and other matters).
+
 2021/03/29:
 
 Due to other projects and health issues, I didn't give any time for GPTP
