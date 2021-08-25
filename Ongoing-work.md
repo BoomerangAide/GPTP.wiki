@@ -1,3 +1,16 @@
+2021/08/25:
+
+Finally got to come back into the project, and just give up the save/load for
+now. It's a great loss, especially for my ideal of allowing unlimited types
+of units, but the project look like it's dying right now, have to cut that.  
+While getting back in it, currently I'm looking into bunker-related stuff, 
+trying to figure the process leading an unit to go to a bunker, and
+eventually try to enter it.  
+Not a lot of motivation, but if I meet a little success, maybe the spark
+will be reignited.  
+And hopefully, will manage to never display "1 year since last upload" in
+the code...how frightening.
+
 2021/05/18:
 
 Tried to get back in the save/load hooking, but it's depressingly confusing and
