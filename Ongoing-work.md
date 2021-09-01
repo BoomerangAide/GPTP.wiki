@@ -1,3 +1,14 @@
+2021/09/01:
+
+I've heard for a long time that Mind Control given as an effect to a weapon
+would result in a crash. But I had never seen evidence of it in the code...
+until today.  
+If I managed to hook that thing, it may be possible to eliminate that annoyance
+(that apparently would also crash with the Feedback effect).  
+Aiming to release something before the Code root display "12 months ago" or "1 year ago"
+as the date of last update.  
+I don't think I will grant it a version number better than 5.941 at this time though.
+
 2021/08/25:
 
 Finally got to come back into the project, and just give up the save/load for
