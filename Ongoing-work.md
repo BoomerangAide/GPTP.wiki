@@ -1,3 +1,12 @@
+2021/09/15:
+
+Currently investigating the thing that make Starcraft non-Broodwar campaign
+non functional. 3 of my 4 hacks in initialize (disabled by default) are most
+likely unnecessary at this point.
+The thing is, I received a report of those hacks breaking something in modding
+at some point (would have to look for where and when exactly this happened 🤷 ).
+I will go ask on StarEdit if needing testing I guess, that's probably where.
+
 2021/09/07:
 
 Finally, a release!🎉  
