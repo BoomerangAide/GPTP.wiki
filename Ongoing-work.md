@@ -1,3 +1,14 @@
+2021/11/04:
+
+Currently working on version 6.100. The big leap is because the current thing
+worked on will be an events system.  
+At the time I'm writing this, it is being set on the interfaces functions. This
+is notable useful if you want to replace the name of an unit that can use several
+forms (unit/building/transport...) since each status display make a different call,
+but with a single event, you can catch all the names setting cases (unless I miss one X_X).  
+It is still quite experimental, and may change shape, but I don't think I may
+give up on it at this point.
+
 2021/09/15:
 
 Currently investigating the thing that make Starcraft non-Broodwar campaign
