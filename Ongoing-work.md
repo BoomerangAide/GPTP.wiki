@@ -1,3 +1,11 @@
+2021/12/26:
+
+I've been in a slump again for a while, but I will be able to pull through
+eventually, and maybe go back once in a while in the code in the mean time.  
+I think I will completely split the functions with events instead of mixing 
+the code in like I had been doing, make it easier for who would just want to
+read the code to know how SC work.
+
 2021/11/04:
 
 Currently working on version 6.100. The big leap is because the current thing
