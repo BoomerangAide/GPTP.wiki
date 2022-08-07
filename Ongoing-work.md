@@ -1,3 +1,10 @@
+2022/08/07:
+
+Heat-powered slump currently. I should be able to get back to work when
+the temperatures get more friendly again.  
+It's scary to see it has been 3 months already since last release that was
+already desperate.
+
 2022/04/05:
 
 I'm currently finding time, time and time again, to work on my events system,
