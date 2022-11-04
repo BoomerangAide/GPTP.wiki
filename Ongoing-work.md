@@ -1,3 +1,9 @@
+2022/11/04:
+
+Temperature changes didn't improve things much. It's just very hard to work
+on things that can't be tested or used easily while the whole is still incomplete.  
+And now VS complains that it's obsolete and I should get the new one <_<.
+
 2022/08/07:
 
 Heat-powered slump currently. I should be able to get back to work when
