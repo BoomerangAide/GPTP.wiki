@@ -1,3 +1,14 @@
+2023/01/28:
+
+Sorry, had to change home, so right now no advance possible.  
+I don't want to ever have to say the project is dead, but
+it won't be easy this time to prevent the project to display
+1 year since last change.  
+I'm still lurking here and on staredit.net though, if there was
+a need for a bugfix or a proposal that seems easy enough to set in
+place (though I would not be able to give you the info needed to be
+able to tell if something is easy or not).
+
 2022/11/04:
 
 Temperature changes didn't improve things much. It's just very hard to work
